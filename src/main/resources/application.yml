@@ -1,0 +1,14 @@
+server:
+  port: 8080
+
+spring:
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+  jpa:
+    show-sql: true
+
+
+file:
+  root-folder: /home/jake/Documents/code/EMAPS/map-events-app/local-files
